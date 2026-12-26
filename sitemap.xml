@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Syed Yusuf Hussaini — Customer Success Executive at Leadrat, Dubai -->
+  <url>
+    <loc>https://syedyusufhussaini.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://syedyusufhussaini.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://syedyusufhussaini.com/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://syedyusufhussaini.com/assets/og-image.jpg</image:loc>
+      <image:title>Syed Yusuf Hussaini — Customer Success Executive at Leadrat, Dubai</image:title>
+      <image:caption>Neon sunset over the Dubai coastline with palm trees and the Burj Khalifa, from the website of Syed Yusuf Hussaini, software tester and CRM specialist in Dubai.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://syedyusufhussaini.com/assets/img-95104e7bb51f.webp</image:loc>
+      <image:title>Syed Yusuf Hussaini — game character portrait</image:title>
+      <image:caption>Stylised game-character artwork of Syed Yusuf Hussaini against a Dubai sunset, opening image of his interactive portfolio website.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://syedyusufhussaini.com/assets/img-d90cfcfde974.webp</image:loc>
+      <image:title>Syed Yusuf Hussaini profile — Leadrat Customer Success Executive</image:title>
+      <image:caption>Profile artwork of Syed Yusuf Hussaini, Customer Success Executive at Leadrat since March 2026, previously with Indus Real Estate.</image:caption>
+    </image:image>
+  </url>
+
+</urlset>
